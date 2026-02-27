@@ -1,0 +1,256 @@
+body{
+    background-color: black;
+}
+
+h1{
+    font-family:'Arial Narrow Bold';
+    color: #8b0000;
+    font-size: 4rem;
+}
+h2{
+    font-family: serif;
+    font-size: 3rem;
+}
+
+p{
+    color:white;
+    font-family: serif;
+    font-size: 1.5rem;
+}
+
+/*DISEÑOS DE NAVBAR------------------------------------*/
+.navbar .container {
+    position: relative;
+}
+
+/* Logo para pantallas grandes */
+.navbar-brand {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+/* Logo para móviles */
+.mobile-logo {
+    position: relative;
+    left: 0;
+    transform: none;
+    margin: 0 auto;
+}
+
+.logo-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1;
+    margin-right: 0.5rem;
+}
+.logo-symbol {
+    font-size: 1.5rem;
+    margin-left: 0.5rem;
+}
+.nav-link {
+    color: white !important;
+    transition: color 0.3s ease;
+}
+.nav-link:hover {
+    color: #8b0000 !important;
+}
+
+/*COLORES DE FONDOS, TEXTOS Y GRADIENTES----------------*/
+
+.gothic-font {
+    font-family: 'Serif', 'Times New Roman', Times, serif !important;
+    letter-spacing: 1px;
+    font-size: 1.5rem !important;
+}
+
+.bg-red{
+    background-color: 	#701D23 !important;
+}
+
+.bg-gradient-red{
+    background: linear-gradient(to top, black, #701D23)
+}
+
+.text-red{
+    color:#8b0000;
+}
+
+.bg-gray1{
+    background: linear-gradient(to top, #666666, black);
+}
+.bg-gray2 {
+    background-color: #666666;
+}
+
+.custom-btn {
+    width: 200px !important; /* Hace el botón más largo */
+    font-size: 1.5rem !important; /* Agranda el texto */
+    color: white !important; /* Asegura que el texto sea blanco */
+}
+/*IMAGENES DE ROPA-------------------------------------*/
+.custom-image {
+    max-width: 100%; /* Asegura que la imagen no sea más grande que su contenedor */
+    height: auto; /* Mantiene la proporción de la imagen */
+    transition: transform 0.3s ease, filter 0.3s ease; /* Suaviza el efecto de hover */
+}
+
+.custom-image:hover {
+    transform: scale(1.05); /* Amplía ligeramente la imagen al pasar el mouse */
+    filter: brightness(1.2); /* Hace la imagen más brillante al pasar el mouse */
+}
+
+/*DISEÑO DE LAS CARD -------------------------------------*/
+
+.custom-card {
+    background-color: black; /* Fondo negro */
+    color: white; /* Texto en blanco */
+    font-family: serif; /* Fuente serif */
+    border: 2px solid #8b0000; /* Borde rojo oscuro */
+    transition: transform 0.3s ease-in-out;
+}
+
+.custom-card:hover {
+    transform: scale(1.05); /* Efecto de aumento al pasar el mouse */
+}
+
+.product-add{
+    font-size: 20px;
+    width: 100%;
+}
+
+/*DISEÑO DE LA TIENDA-------------------------------------*/
+.custom-cardT {
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3); /* Sombra para dar profundidad */
+}
+
+.custom-card-imgT {
+    max-height: 400px; /* Limita la altura de la imagen */
+    object-fit: cover; /* Ajusta la imagen para que no se distorsione */
+    border-top-left-radius: 10px; /* Bordes redondeados de la imagen */
+    border-top-right-radius: 10px;
+}
+
+.card-bodyT {
+    font-size: 0.7rem !important; /* Reduce ligeramente el tamaño del texto */
+    font-family: serif !important;
+}
+
+.custom-cardT:hover {
+    transform: scale(1.05); /* Ampliación al pasar el mouse */
+    transition: transform 0.3s ease; /* Suaviza la animación */
+}
+
+.card-text{
+    font-size: 1.2rem !important; /* Reduce ligeramente el tamaño del texto */
+    font-family: serif !important;
+}
+
+.prices{
+    font-size: 2rem !important;
+    color: #CF010B;
+    font-style: italic;
+}
+
+/*footer-------------------------------------------*/
+
+/* Estilos del footer */
+.footer {
+    background-color: #8b0000;
+}
+
+/* Formularios */
+.footer form label {
+    font-weight: bold;
+}
+
+.footer form input,
+.footer form textarea {
+    background-color: black;
+    color: white;
+    border: 1px solid white;
+}
+
+.footer form input:focus,
+.footer form textarea:focus {
+    background-color: black;
+    color: white;
+    border-color: #fff;
+    box-shadow: none;
+}
+
+/* Redes sociales */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.social-icon a{
+    font-size: 2rem;
+    color: white;
+    transition: color 0.3s ease;
+}
+
+.social-icon a:hover {
+    color: black;
+}
+
+/* Enlaces legales */
+.footer-link {
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: serif;
+    display: block;
+    margin: 5px 0;
+    transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+    color: black;
+}
+
+/* Derechos de autor */
+.footer p {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+/*RESPONSIVOS-------------------------------*/
+
+/* Ajustes responsivos */
+@media (max-width: 991px) {
+    .navbar .container {
+        flex-wrap: nowrap;
+    }
+    
+    .cart-icon {
+        order: 1;
+    }
+    
+    .mobile-logo {
+        order: 2;
+    }
+    
+    .navbar-toggler {
+        order: 3;
+    }
+    
+    .navbar-collapse {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background-color: black;
+        padding: 1rem;
+        z-index: 1000;
+    }
+}
+
+
