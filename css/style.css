@@ -1,3 +1,4 @@
+/*DISEÑOS GLOBALES DE CSS*/
 body{
     background-color: black;
 }
@@ -86,11 +87,11 @@ p{
 .custom-btn {
     width: 200px !important; /* Hace el botón más largo */
     font-size: 1.5rem !important; /* Agranda el texto */
-    color: white !important; /* Asegura que el texto sea blanco */
+    color: white !important; 
 }
 /*IMAGENES DE ROPA-------------------------------------*/
 .custom-image {
-    max-width: 100%; /* Asegura que la imagen no sea más grande que su contenedor */
+    max-width: 100%; 
     height: auto; /* Mantiene la proporción de la imagen */
     transition: transform 0.3s ease, filter 0.3s ease; /* Suaviza el efecto de hover */
 }
